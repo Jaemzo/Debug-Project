@@ -29,7 +29,8 @@ function printReciept(customer) {
   for (let index = 0; index < 4; index++) {
     total += reciept[index].total;
   }
-
+  console.log(`Customer: ${customer.name}`);
+  console.log(`Shipping: $${customer.shipping}`);
   console.table(reciept);
   return reciept;
 }
@@ -37,8 +38,8 @@ function printReciept(customer) {
 function main() {
   customers.forEach((customer) => printReciept(customer));
 
-  console.log(`orders processed: ${processed}`);
-  console.log(`orders total: ${total}`);
+  console.log(`Orders Processed: ${processed}`);
+  console.log(`Orders Profit: ${total}`);
 }
 
 main();
